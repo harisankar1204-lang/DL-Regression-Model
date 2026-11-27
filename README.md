@@ -40,9 +40,9 @@ Use the trained model to predict  for a new input value .
 
 ## PROGRAM
 
-### Name:
+### Name:Harish.s
 
-### Register Number:
+### Register Number:212225243001
 
 ```python
 class Model(nn.Module):
